@@ -1,0 +1,2 @@
+# Preserve exact imported bytes across operating systems.
+* -text
